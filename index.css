@@ -1,0 +1,21 @@
+body {
+    background: linear-gradient(to right, #000000, #ea00ff);
+}
+.box {
+  width: 85%;
+  min-height: 450px;
+  max-width: 320px;
+  padding: 20px;
+  background: rgb(82, 82, 82);
+  border-radius: 18px;
+  text-align: center;
+    box-shadow: 0 10px 39px rgba(0, 0, 0, 0.8);
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
